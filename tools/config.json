@@ -1,0 +1,33 @@
+{
+ "n": 4558,
+ "name": "Game Collection Guide",
+ "function": "Interactive game collection guide with educational guidance, myths and truths and FAQs",
+ "palette": "#fffffc",
+ "layout": "rail",
+ "port": 45580,
+ "defaults": [
+  14.0,
+  3.5,
+  1.0,
+  7.0
+ ],
+ "result": [
+  10.5,
+  1.5,
+  10.5,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (shelf audits)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M22 98 V30 M98 98 V30 M16 98 H104\" stroke=\"#fffffc\" stroke-width=\"6\" stroke-linecap=\"round\"/><rect x=\"32\" y=\"44\" width=\"14\" height=\"54\" fill=\"#fffffc\" opacity=\".7\"/><rect x=\"50\" y=\"36\" width=\"14\" height=\"62\" fill=\"none\" stroke=\"#fffffc\" stroke-width=\"5\"/><rect x=\"68\" y=\"50\" width=\"14\" height=\"48\" fill=\"#fffffc\" opacity=\".4\"/></svg>"
+}
